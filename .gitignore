@@ -1,0 +1,9 @@
+env/
+CONVERSION_INSTRUCTIONS.md
+convert_to_tflite_quantized.py
+convert_to_tflite.py
+convert_to_tflite_simple.py
+streamlit_app.py
+requirements.txt
+wheats_model.h5
+wheats_model.tflite
